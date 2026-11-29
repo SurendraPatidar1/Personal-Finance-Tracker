@@ -68,7 +68,7 @@ The application follows a modern full-stack architecture using Angular, Spring B
 
 ### AI Assistant
 
-![Analytics](AIAssistant(2).png)
+![Analytics](Ai-Assistant.png)
 
 ### MCP Assistant
 
