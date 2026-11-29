@@ -48,35 +48,35 @@ The application follows a modern full-stack architecture using Angular, Spring B
 
 ### Banner
 
-![Dashboard](banner.png)
+![Dashboard](screenshot/banner.png)
 
 ### Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](screenshot/dashboard.png)
 
 ### Accounts
 
-![Dashboard](accounts.png)
+![Dashboard](screenshot/accounts.png)
 
 ### Transactions Management
 
-![Transactions](transactions.png)
+![Transactions](screenshot/transactions.png)
 
 ### Budget Tracking
 
-![Budget](budgets.png)
+![Budget](screenshot/budgets.png)
 
 ### AI Assistant
 
-![Analytics](Ai-Assistant.png)
+![Analytics](screenshot/Ai-Assistant.png)
 
 ### MCP Assistant
 
-![Analytics](mcp.png)
+![Analytics](screenshot/mcp.png)
 
 ### Multi-Agent System
 
-![Analytics](multi-agent.png)
+![Analytics](screenshot/multi-agent.png)
 
 ---
 
