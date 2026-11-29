@@ -207,8 +207,6 @@ Swagger  : http://localhost:8080/swagger-ui/index.html
 
 GitHub: https://github.com/SurendraPatidar1
 
-LinkedIn: Add your LinkedIn Profile
-
 ---
 
 ## Project Status
